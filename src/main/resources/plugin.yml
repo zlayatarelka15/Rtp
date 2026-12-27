@@ -1,0 +1,13 @@
+name: NymbusRTP
+version: '1.0.0'
+main: me.nymbus.rtp.Main
+api-version: '1.21'
+depend: [Vault]
+softdepend: [BetterRTP, DeluxeMenus]
+commands:
+  rtp:
+    description: Случайный телепорт
+    usage: /rtp [near|medium|far]
+permissions:
+  nymbusrtp.admin:
+    default: op

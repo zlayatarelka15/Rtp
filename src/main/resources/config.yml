@@ -1,0 +1,14 @@
+# price - цена, cooldown - секунды, location - имя из locations.yml BetterRTP
+rtp:
+  near:
+    price: 0
+    cooldown: 60
+    location: nymbus_near
+  medium:
+    price: 100000
+    cooldown: 0
+    location: nymbus_medium
+  far:
+    price: 500000
+    cooldown: 0
+    location: nymbus_far
